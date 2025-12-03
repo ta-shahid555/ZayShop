@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shopping Cart - Eiser Ecommerce</title>
+
+    <!-- Bootstrap CSS (Local + CDN) -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Nice Select-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css">
+
+    <!-- Icons -->
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/header-footer.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">    
+
+
+  </head>
+  <body>
+    
+    <!-- Start Top Nav -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between fw-bold">
+                <div>
+                    <i class="fa fa-envelope mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="mailto:info@company.com">info@company.com</a>
+                    <i class="fa fa-phone mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel:010-020-0340">010-020-0340</a>
+                </div>
+                <div>
+                    <a class="text-light" href="https://fb.com/templatemo" target="_blank" rel="sponsored"><i class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://twitter.com/" target="_blank"><i class="fab fa-twitter fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin fa-sm fa-fw"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Close Top Nav -->
+
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <a class="navbar-brand text-success logo h1 align-self-center" href="index.html">
+                Zay
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar align-self-center d-flex">
+                    <div class="d-lg-none flex-sm-fill mt-3 mb-4 col-7 col-sm-auto pr-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="inputMobileSearch" placeholder="Search ...">
+                            <div class="input-group-text">
+                                <i class="fa fa-fw fa-search"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="nav-icon d-none d-lg-inline" href="#" data-bs-toggle="modal" data-bs-target="#templatemo_search">
+                        <i class="fa fa-fw fa-search text-dark mr-2"></i>
+                    </a>
+                    <a class="nav-icon position-relative text-decoration-none" href="cart.html">
+                        <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
+                        <span class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">7</span>
+                    </a>
+                    <a class="nav-icon position-relative text-decoration-none" href="log-in.html">
+                        <i class="fa fa-fw fa-user text-dark mr-3"></i>
+                        <span class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">+99</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Close Header -->
+
+    <!-- Modal -->
+    <div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="w-100 pt-1 mb-5 text-right">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form action="" method="get" class="modal-content modal-body border-0 p-0">
+                <div class="input-group mb-2">
+                    <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Search ...">
+                    <button type="submit" class="input-group-text bg-success text-light">
+                        <i class="fa fa-fw fa-search text-white"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!--================Home Banner Area =================-->
+    <!-- Start Content Page -->
+    <div class="container-fluid bg-light py-5 bg-success">
+        <div class="col-md-6 m-auto text-center text-white">
+            <h1 class="text-white fw-bold" data-aos="fade-down" data-aos-delay="200ms" data-aos-duration="1500ms">CHECKOUT</h1>
+            <p style="font-size:18px; font-weight: 300;" data-aos="fade-up" data-aos-delay="200ms" data-aos-duration="1500ms">
+                You’re almost there! Fill in your details below to place your order. We guarantee a safe and hassle-free checkout.
+            </p>
+        </div>
+    </div>
+    <!--================End Home Banner Area =================-->
+
+    <!--================Checkout Area =================-->
+    <section class="checkout_area section_gap">
+      <div class="container">
+        <div class="returning_customer">
+          <div class="check_title">
+            <h2>
+              Returning Customer?
+              <a href="#" class="text-success">Click here to login</a>
+            </h2>
+          </div>
+          <p>
+            If you have shopped with us before, please enter your details in the
+            boxes below. If you are a new customer, please proceed to the
+            Billing & Shipping section.
+          </p>
+          <form
+            class="row contact_form"
+            action="#"
+            method="post"
+            novalidate="novalidate"
+          >
+            <div class="col-md-6 form-group p_star">
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                name="name"
+                value=" "
+              />
+              <span
+                class="placeholder"
+                data-placeholder="Username or Email"
+              ></span>
+            </div>
+            <div class="col-md-6 form-group p_star">
+              <input
+                type="password"
+                class="form-control"
+                id="password"
+                name="password"
+                value=""
+              />
+              <span class="placeholder" data-placeholder="Password"></span>
+            </div>
+            <div class="col-md-12 form-group">
+              <button type="submit" value="submit" class="btn-success submit_btn" data-aos="zoom-in" data-aos-delay="200ms" data-aos-duration="1500ms">
+                Send Message
+              </button>
+              <div class="creat_account">
+                <input type="checkbox" id="f-option" name="selector" />
+                <label for="f-option">Remember me</label>
+              </div>
+              <a class="lost_pass" href="#">Lost your password?</a>
+            </div>
+          </form>
+        </div>
+        <div class="cupon_area">
+          <div class="check_title">
+            <h2>
+              Have a coupon?
+              <a href="#" class="text-success">Click here to enter your code</a>
+            </h2>
+          </div>
+          <input type="text" placeholder="Enter coupon code" />
+          <a class="tp_btn" href="#" data-aos="zoom-in" data-aos-delay="200ms" data-aos-duration="1500ms">Apply Coupon</a>
+        </div>
+        <div class="billing_details">
+          <div class="row">
+            <div class="col-lg-8">
+              <h3>Billing Details</h3>
+              <form
+                class="row contact_form"
+                action="#"
+                method="post"
+                novalidate="novalidate"
+              >
+                <div class="col-md-6 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="first"
+                    name="name"
+                  />
+                  <span
+                    class="placeholder"
+                    data-placeholder="First name"
+                  ></span>
+                </div>
+                <div class="col-md-6 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="last"
+                    name="name"
+                  />
+                  <span class="placeholder" data-placeholder="Last name"></span>
+                </div>
+                <div class="col-md-12 form-group">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="company"
+                    name="company"
+                    placeholder="Company name"
+                  />
+                </div>
+                <div class="col-md-6 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="number"
+                    name="number"
+                  />
+                  <span
+                    class="placeholder"
+                    data-placeholder="Phone number"
+                  ></span>
+                </div>
+                <div class="col-md-6 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="email"
+                    name="compemailany"
+                  />
+                  <span
+                    class="placeholder"
+                    data-placeholder="Email Address"
+                  ></span>
+                </div>
+                <div class="col-md-12 form-group p_star">
+                  <select class="country_select">
+                    <option value="1">Country</option>
+                    <option value="2">Country</option>
+                    <option value="4">Country</option>
+                  </select>
+                </div>
+                <div class="col-md-12 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="add1"
+                    name="add1"
+                  />
+                  <span
+                    class="placeholder"
+                    data-placeholder="Address line 01"
+                  ></span>
+                </div>
+                <div class="col-md-12 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="add2"
+                    name="add2"
+                  />
+                  <span
+                    class="placeholder"
+                    data-placeholder="Address line 02"
+                  ></span>
+                </div>
+                <div class="col-md-12 form-group p_star">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="city"
+                    name="city"
+                  />
+                  <span class="placeholder" data-placeholder="Town/City"></span>
+                </div>
+                <div class="col-md-12 form-group p_star">
+                  <select class="country_select">
+                    <option value="1">District</option>
+                    <option value="2">District</option>
+                    <option value="4">District</option>
+                  </select>
+                </div>
+                <div class="col-md-12 form-group">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="zip"
+                    name="zip"
+                    placeholder="Postcode/ZIP"
+                  />
+                </div>
+                <div class="col-md-12 form-group">
+                  <div class="creat_account">
+                    <input type="checkbox" id="f-option2" name="selector" />
+                    <label for="f-option2">Create an account?</label>
+                  </div>
+                </div>
+                <div class="col-md-12 form-group">
+                  <div class="creat_account">
+                    <h3>Shipping Details</h3>
+                    <input type="checkbox" id="f-option3" name="selector" />
+                    <label for="f-option3">Ship to a different address?</label>
+                  </div>
+                  <textarea
+                    class="form-control"
+                    name="message"
+                    id="message"
+                    rows="1"
+                    placeholder="Order Notes"
+                  ></textarea>
+                </div>
+              </form>
+            </div>
+            <div class="col-lg-4">
+              <div class="order_box">
+                <h2>Your Order</h2>
+                <ul class="list">
+                  <li>
+                    <a href="#"
+                      >Product
+                      <span>Total</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      >Fresh Blackberry
+                      <span class="middle">x 02</span>
+                      <span class="last">$720.00</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      >Fresh Tomatoes
+                      <span class="middle">x 02</span>
+                      <span class="last">$720.00</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      >Fresh Brocoli
+                      <span class="middle">x 02</span>
+                      <span class="last">$720.00</span>
+                    </a>
+                  </li>
+                </ul>
+                <ul class="list list_2">
+                  <li>
+                    <a href="#"
+                      >Subtotal
+                      <span>$2160.00</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      >Shipping
+                      <span>Flat rate: $50.00</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      >Total
+                      <span>$2210.00</span>
+                    </a>
+                  </li>
+                </ul>
+                <div class="payment_item">
+                  <div class="radion_btn">
+                    <input type="radio" id="f-option5" name="selector" />
+                    <label for="f-option5">Check payments</label>
+                    <div class="check"></div>
+                  </div>
+                  <p>
+                    Please send a check to Store Name, Store Street, Store Town,
+                    Store State / County, Store Postcode.
+                  </p>
+                </div>
+                <div class="payment_item active">
+                  <div class="radion_btn">
+                    <input type="radio" id="f-option6" name="selector" />
+                    <label for="f-option6">Paypal </label>
+                    <img src="assets/img/card.jpg" alt="" />
+                    <div class="check"></div>
+                  </div>
+                  <p class="text-success">
+                    Please send a check to Store Name, Store Street, Store Town,
+                    Store State / County, Store Postcode.
+                  </p>
+                </div>
+                <div class="creat_account">
+                  <input type="checkbox" id="f-option4" name="selector" />
+                  <label for="f-option4">I’ve read and accept the </label>
+                  <a href="#" class="text-success">terms & conditions*</a>
+                </div>
+                <a class="main_btn btn-success" href="#" data-aos="zoom-in" data-aos-delay="200ms" data-aos-duration="1500ms">Proceed to Paypal</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================End Checkout Area =================-->
+
+    <!-- Start Footer -->
+    <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-success border-bottom pb-3 border-light logo">Zay Shop</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            123 Consectetur at ligula 10660
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none" href="tel:010-020-0340">010-020-0340</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none" href="mailto:info@company.com">info@company.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Products</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="#">Luxury</a></li>
+                        <li><a class="text-decoration-none" href="#">Sport Wear</a></li>
+                        <li><a class="text-decoration-none" href="#">Men's Shoes</a></li>
+                        <li><a class="text-decoration-none" href="#">Women's Shoes</a></li>
+                        <li><a class="text-decoration-none" href="#">Popular Dress</a></li>
+                        <li><a class="text-decoration-none" href="#">Gym Accessories</a></li>
+                        <li><a class="text-decoration-none" href="#">Sport Shoes</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Further Info</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="index.html">Home</a></li>
+                        <li><a class="text-decoration-none" href="about.html">About Us</a></li>
+                        <li><a class="text-decoration-none" href="contact.html">Shop Locations</a></li>
+                        <li><a class="text-decoration-none" href="faqs.html">FAQs</a></li>
+                        <li><a class="text-decoration-none" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="row text-light mb-4">
+                <div class="col-12 mb-3">
+                    <div class="w-100 my-3 border-top border-light"></div>
+                </div>
+                <div class="col-auto me-auto">
+                    <ul class="list-inline text-left footer-icons">
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="http://facebook.com/"><i class="fab fa-facebook-f fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.instagram.com/"><i class="fab fa-instagram fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://twitter.com/"><i class="fab fa-twitter fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.linkedin.com/"><i class="fab fa-linkedin fa-lg fa-fw"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-auto">
+                    <label class="sr-only" for="subscribeEmail">Email address</label>
+                    <div class="input-group mb-2">
+                        <input type="text" class="form-control bg-dark border-light" id="subscribeEmail" placeholder="Email address">
+                        <div class="input-group-text btn-success text-light">Subscribe</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-light">
+                            Copyright &copy; 2021 Company Name 
+                            | Designed by <a rel="sponsored" href="index.html" target="_blank">ZeyShop</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- End Footer -->
+
+
+    <!-- JavaScript -->
+    <!-- Core JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+    <script>
+      $(document).ready(function() {
+        $('select').niceSelect();
+      });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Extra (optional) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-ajaxchimp/1.3.0/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Theme Custom JS (apna khud banan padega) -->
+    <script src="assets/js/templatemo.js"></script>
+  </body>
+</html>
